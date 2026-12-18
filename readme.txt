@@ -1,9 +1,9 @@
 === List all URLs ===
-Contributors: psykro, evster
+Contributors: psykro, evster, fatihkadirakin
 Tags: URLs
-Requires at least: 3.0.1
+Requires at least: 4.6
 Tested up to: 7.2
-Stable Tag: 1.0.1
+Stable Tag: 1.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,12 @@ Development of this plugin now takes place in this [GitHub repository](https://g
 The List All URLs admin page
 
 == Changelog ==
+
+= 1.0.3 =
+Tested on WordPress 7.2
+
+= 1.0.2 =
+Add fatihkadirakin as a contributor
 
 = 1.0.1 =
 Removal of Feature API integration
