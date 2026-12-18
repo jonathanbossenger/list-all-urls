@@ -3,11 +3,12 @@ Contributors: psykro, evster, fatihkadirakin
 Tags: URLs
 Requires at least: 4.6
 Tested up to: 7.2
-Stable Tag: 1.0.3
+Requires PHP: 7.0
+Stable Tag: 1.0.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Creates a page in the admin panel under Settings > List All URLs that outputs an ordered list of all of the website's published URLs.
+Creates a page in the admin panel under Tools > List All URLs that outputs an ordered list of all of the website's published URLs.
 
 == Description ==
 
@@ -25,7 +26,7 @@ If you spot a bug or have an idea of how I can improve my code please let me kno
 
 1. Upload `list-all-urls.php` to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
-3. Go to `Settings > List all URLs` within the admin panel to generate an ordered list of all website URLs.
+3. Go to `Tools > List All URLs` within the admin panel to generate an ordered list of all website URLs.
 
 == Frequently Asked Questions ==
 
@@ -41,6 +42,13 @@ Development of this plugin now takes place in this [GitHub repository](https://g
 The List All URLs admin page
 
 == Changelog ==
+
+= 1.0.4 =
+Moved the List All URLs page from the Settings menu to the Tools menu
+Added a nonce check to the form and escaped output
+Added a page heading and form labels to the admin page
+Refactored code and renamed functions to use the list_all_urls prefix
+Now requires PHP 7.0 or later
 
 = 1.0.3 =
 Tested on WordPress 7.2

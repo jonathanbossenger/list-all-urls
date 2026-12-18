@@ -2,13 +2,14 @@
 /**
  * Plugin Name: List all URLs
  * Plugin URI: https://jonathanbossenger.com
- * Description: Creates a page in the admin panel under Settings > List All URLs that outputs an ordered list of all of the website's published URLs.
- * Version: 1.0.3
+ * Description: Creates a page in the admin panel under Tools > List All URLs that outputs an ordered list of all of the website's published URLs.
+ * Version: 1.0.4
  * Author: Jonathan Bossenger
  * Author URI: https://jonathanbossenger.com
  * License: GPL v2 or higher
  * License URI: License URI: http://www.gnu.org/licenses/gpl-2.0.html
  * Tested up to: 7.2
+ * Requires PHP: 7.0
  * Text Domain: list-all-urls
  */
 
@@ -96,7 +97,7 @@ function list_all_urls_render_admin_page() {
 			foreach ( $post_types as $post_type ) :
 				$pt_id = 'getpost-' . $post_type->name;
 				?>
-				<label for="<?php echo esc_attr( $pt_id ); ?>"><input id="<?php echo esc_attr( $pt_id ); ?>" type="radio" name="getpost-radio" value="<?php echo esc_attr( $post_type->name ); ?>"/> <?php echo esc_html( $post_type->labels->singular_name ); ?>Posts Only</label><br>
+				<label for="<?php echo esc_attr( $pt_id ); ?>"><input id="<?php echo esc_attr( $pt_id ); ?>" type="radio" name="getpost-radio" value="<?php echo esc_attr( $post_type->name ); ?>"/> <?php echo esc_html( $post_type->labels->singular_name ); ?> Posts Only</label><br>
 			<?php endforeach; ?>
 			<br>
 			<label for="makelinks"><input id="makelinks" type="checkbox" name="makelinks" value="makelinks"/> Make the generated list of URLs clickable hyperlinks</label> <br>
